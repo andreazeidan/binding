@@ -4,7 +4,7 @@
 	--blue: #0C2A42;
 	--cream: #f4ede1;
 	--pink: #eba8a8;
-	--black: rgb(34, 34, 34);
+	--black: black;
 
 
 	--serif:  "Cormorant Garamond", "Cormorant", Garamond, Georgia, sans-serif;
@@ -16,20 +16,23 @@
 
 body {
 	background-color: var(--cream);
-	color: var(--black);
+	color: var(--red);
 	font-family: var(--serif);
 	font-size: 1.2rem;
 	line-height: 2rem;
 	text-align: center;
 	padding: 2rem;
 }
+
 header{
+	margin:1rem;
 	text-align: center;
 	display:flex;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-	border: solid 0.1rem var(--black);
+	border: solid 0.1rem var(--red);
+
 
 
 
