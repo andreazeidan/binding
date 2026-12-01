@@ -1,12 +1,15 @@
 :root {
 	/* color */
-	--cardcolor: #5c1018;
+	--cardcolor: var(--pink);
 	--cream:   #f4ede1;
 	--pink:   #eba8a8;
 
 	/* type */
 	--body:  "Cormorant Garamond";
 	--script: "Pinyon Script", serif;
+	--beauty: "Pinyon Script", serif;
+	--love: "Alex Brush"; serif;
+	--ugly: "Imperial Script", serif;
 }
 
 body {
@@ -53,7 +56,7 @@ nav{
 
 	ol{
 		display: grid;
-		grid-template-columns:repeat(4, 1fr);;
+		grid-template-columns:repeat(4, 1fr);
 		gap: 0.1rem;
 	}
 
@@ -78,6 +81,7 @@ nav{
 	.pink{
 		color: var(--pink);
 	}
+
 }
 p a{
 	color: var(--pink);
@@ -95,6 +99,7 @@ h1{
 	font-size: 4rem;
 	line-height: 5rem;
 }
+
 
 p{
 	margin-block-start: 1rem;

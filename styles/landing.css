@@ -14,36 +14,19 @@
 
 }
 
-body {
-	background-color: var(--cream);
-	color: var(--red);
-	font-family: var(--serif);
-	font-size: 1.2rem;
-	line-height: 2rem;
-	text-align: center;
-	padding: 2rem;
+.beautytitle{
+	font-family: var(--beauty);
+	color: var(--red)
 }
 
-header{
-	margin:1rem;
-	text-align: center;
-	display:flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	border: solid 0.1rem var(--red);
-
-
-
-
-	background-color: var(--cream);
-	min-block-size: 70vh;
+.lovetitle{
+	font-family: var(--love);
+	color: var(--green);
 }
 
-h1 {
-	font-family: var(--script);
-	font-size: 4.5rem;
-	line-height: 6rem;
+.uglytitle{
+	font-family: var(--ugly);
+	color: var(--blue)
 }
 
 p {
@@ -55,8 +38,13 @@ p {
 	text-align: left;
 }
 
-ol {
+nav{
+	position: static;
+	background-color: var(--cream);
+
+	ol {
 	display: grid;
+	grid-template-columns: 1fr;
 	gap: 1rem;
 }
 
@@ -64,19 +52,25 @@ a {
 	position: relative;
 	display: block;
 	padding: 2rem;
-	background-color: var(--red);
 	color: var(--cream);
-	font-family: var(--beauty);
 	font-size: 2.5rem;
 	line-height: 3rem;
 	text-decoration: none;
 
+	&.beautytitle {
+	color: var(--cream);
+	background-color: var(--red);
+	font-family: var(--beauty);
+	}
+
 	&.lovetitle {
+	color: var(--cream);
 	background-color: var(--green);
 	font-family: var(--love);
 	}
 
 	&.uglytitle {
+	color: var(--cream);
 	background-color: var(--blue);
 	font-family: var(--ugly);
 	}
@@ -95,6 +89,9 @@ a:hover {
 	color: var(--red);
 }
 
+}
+
+
 .author {
 	display: block;
 	font-family: var(--serif);
@@ -102,26 +99,5 @@ a:hover {
 	line-height: 1.5rem;
 	margin-block-start: 0.5rem;
 }
-
-body span{
-	display: block;
-	text-align: center;
-
-	&.beautytitle{
-	font-family: var(--beauty);
-	color: var(--red)
-	}
-
-	&.lovetitle{
-	font-family: var(--love);
-	color: var(--green);
-	}
-
-	&.uglytitle{
-	font-family: var(--ugly);
-	color: var(--blue)
-	}
-}
-
 
 
