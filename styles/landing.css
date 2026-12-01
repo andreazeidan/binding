@@ -14,23 +14,30 @@
 
 }
 
-.beautytitle{
+
+header{
+	border: solid 0.1rem var(--black);
+}
+
+h1{
+	font-size: 5rem;
+	font-weight:600;
+
+	.beautytitle{
 	font-family: var(--beauty);
 	color: var(--red)
-}
+	}
 
-.lovetitle{
+	.lovetitle{
 	font-family: var(--love);
 	color: var(--green);
-}
+	}
 
-.uglytitle{
+	.uglytitle{
 	font-family: var(--ugly);
 	color: var(--blue)
-}
+	}
 
-p {
-	margin-block-start: 1rem;
 }
 
 .about {
@@ -41,6 +48,8 @@ p {
 nav{
 	position: static;
 	background-color: var(--cream);
+	margin-inline: 0rem;
+	padding: 0rem;
 
 	ol {
 	display: grid;
@@ -61,18 +70,21 @@ a {
 	color: var(--cream);
 	background-color: var(--red);
 	font-family: var(--beauty);
+	font-weight:400;
 	}
 
 	&.lovetitle {
 	color: var(--cream);
 	background-color: var(--green);
 	font-family: var(--love);
+	font-weight:400;
 	}
 
 	&.uglytitle {
 	color: var(--cream);
 	background-color: var(--blue);
 	font-family: var(--ugly);
+	font-weight:400;
 	}
 
 }
@@ -100,4 +112,15 @@ a:hover {
 	margin-block-start: 0.5rem;
 }
 
+.credits {
+	background-color: var(--pink);
+	color: var(--black);
+	margin-inline: -1rem;
+	margin-block-end: 0rem;
+	padding-block: 2rem;
+}
 
+.credits p {
+	color: var(--black);
+	margin-inline: 1rem;
+}
