@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 689.25">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: rgba(0, 0, 0, .08);
+      }
+
+      .cls-2 {
+        fill: #e2dbd0;
+      }
+
+      .cls-3 {
+        fill: #ebe5dc;
+      }
+
+      .cls-4 {
+        fill: #d1c8bb;
+      }
+
+      .cls-5 {
+        fill: #e4ddd2;
+      }
+    </style>
+  </defs>
+  <polygon class="cls-5" points="0 292.93 306 15.73 612 292.93 0 292.93" vector-effect="non-scaling-stroke"/>
+  <rect class="cls-4" y="292.93" width="612" height="394.4"/>
+  <polygon class="cls-2" points="0 292.93 91.8 530.53 520.2 530.53 612 292.93 612 687.34 0 687.34 0 292.93"/>
+  <line class="cls-1" y1="292.93" x2="612" y2="292.93" vector-effect="non-scaling-stroke"/>
+  <path class="cls-3" d="M55.53,530.53h500.94c22.2,0,40.23,18.03,40.23,40.24v115.98H15.3v-115.98C15.3,548.56,33.33,530.53,55.53,530.53Z"/>
+</svg>

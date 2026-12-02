@@ -124,3 +124,26 @@ a:hover {
 	color: var(--black);
 	margin-inline: 1rem;
 }
+
+body {
+	background-image: url('../envelopeimage.png');
+	background-size: cover;
+	background-position: top center;
+	background-attachment: fixed;
+	padding-block-start: 20vh;
+}
+
+article,header{
+	max-inline-size: 70vw;
+	margin-inline: auto;
+}
+
+header {
+	margin-block-end: 0;
+	position: relative;
+}
+
+
+article {
+	padding-block: 1rem;
+}
