@@ -86,7 +86,7 @@ nav{
 		content: '';
 		position: absolute;
 		inset: 0.5rem;
-		border: 1px solid var(--cream);
+		border: 1px solid var(--pink);
 		}
 
 	.pink{
@@ -193,8 +193,14 @@ footer {
 	border-start-end-radius: 2rem;
 	padding-block: 2rem;
 	text-align: center;
-}
 
+	& .seal {
+	display: block;
+	inline-size: 10rem;
+	margin-inline: auto;
+	margin-block-end: 1rem;
+}
+}
 
 @media screen and (width > 600px) {
 	article,header{
