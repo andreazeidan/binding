@@ -161,3 +161,11 @@ article {
 }
 
 }
+@media screen and (width > 915px){
+	nav ol {
+	display: grid;
+	grid-template-columns: repeat(3,1fr);
+	gap: 1rem;
+}
+
+}
