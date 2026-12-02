@@ -3,6 +3,7 @@
 	--cardcolor: var(--cream);
 	--cream:   #f4ede1;
 	--pink:   #eba8a8;
+	--landing: #b78282;
 
 	/* type */
 	--body:  "Cormorant Garamond";
@@ -13,7 +14,7 @@
 }
 
 body {
-	background-color: var(--cardcolor);
+	background-color: var(--cream);
 	font-family: var(--body);
 	font-size: 1.2rem;
 	line-height: 2rem;
@@ -33,17 +34,24 @@ span{
 	display: block;
 }
 
-header{
-	margin:1rem;
+header {
+	position: relative;
+	padding: 3rem;
 	text-align: center;
-	display:flex;
+	display: flex;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-	border: solid 0.1rem var(--cream);
-	color: var(--cream);
 	background-color: var(--cardcolor);
+	color: var(--cream);
 	min-block-size: 70vh;
+
+	&::after {
+		content: '';
+		position: absolute;
+		inset: 1rem;
+		border: 1px solid var(--pink);
+	}
 }
 
 nav{
@@ -106,6 +114,13 @@ h1{
 
 p{
 	margin-block-start: 1rem;
+
+	&.script{
+	font-family: var(--script);
+	font-size: 1.5rem;
+	padding-block-start: 1.5rem;
+}
+
 }
 
 blockquote {
@@ -158,30 +173,38 @@ strong{
 	font-weight: bold;
 }
 
-
-.button,
-.button:link,
-.button:visited {
-  font-size: 1rem;;
-  padding: 1rem;
-  border: 0.1rem solid var(--pink);
-  background-color: var(--cream);
-  color: var(--cardcolor);
-  text-decoration: none;
-}
-
-.button:hover {
-  background-color: var(--cream);
-  color: var(--cream);
-}
- .button p{
-	color: var(--pink)
+ .credits{
+	margin-block-end: 0;
+	padding-block-end: 2rem;;
+	margin-inline:0.1rem;
  }
-
  .credits p {
-  color: var(--pink);
+  color: var(--black);
   margin-inline: 1rem;
 }
 
+article section:last-child {
+	margin-block-end: 0;
+}
+
+footer {
+	background-color: var(--pink);
+	border-start-start-radius: 2rem;
+	border-start-end-radius: 2rem;
+	padding-block: 2rem;
+	text-align: center;
+	margin-block-start: 2rem;
+}
 
 
+@media screen and (width > 600px) {
+	article,header{
+	max-inline-size: 70vw;
+	min-inline-size: 90vw;
+	margin-inline: auto;
+}
+body {
+	background-color: var(--landing);
+
+}
+}

@@ -3,6 +3,7 @@
 	--green: #564613;
 	--blue: #0C2A42;
 	--cream: #f4ede1;
+	--landing: #c38b8b;
 	--pink: #eba8a8;
 	--black: black;
 
@@ -14,10 +15,6 @@
 
 }
 
-
-header{
-	border: solid 0.1rem var(--black);
-}
 
 h1{
 	font-size: 5rem;
@@ -113,37 +110,54 @@ a:hover {
 }
 
 .credits {
-	background-color: var(--pink);
 	color: var(--black);
 	margin-inline: -1rem;
 	margin-block-end: 0rem;
 	padding-block: 2rem;
+	border-block-start: 1px solid var(--black);
+	margin-inline: 0.5rem;
+
 }
 
 .credits p {
 	color: var(--black);
-	margin-inline: 1rem;
+
 }
 
 body {
 	background-image: url('../envelopeimage.png');
-	background-size: cover;
+	background-size:contain;
 	background-position: top center;
+	background-repeat: no-repeat;
 	background-attachment: fixed;
-	padding-block-start: 20vh;
-}
-
-article,header{
-	max-inline-size: 70vw;
-	margin-inline: auto;
+	padding-block-start: 40vh;
+	background-color: var(--landing);
 }
 
 header {
-	margin-block-end: 0;
-	position: relative;
+	&::after {
+		inset: 2rem;
+		border: 1px solid var(--black);
+	}
 }
 
-
 article {
-	padding-block: 1rem;
+	padding-block-start: 1rem;
+}
+
+@media screen and (width > 600px) {
+	body {
+	padding-block-start: 20vh;
+	}
+
+	body {
+	background-image: url('../envelopeimage.png');
+	background-size: cover;
+	background-position: top center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	padding-block-start: 45vh;
+	background-color: var(--landing);
+}
+
 }
