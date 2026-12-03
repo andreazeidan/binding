@@ -203,16 +203,13 @@ strong{
 }
 
 
- .credits p {
-  color: var(--black);
-  margin-inline: var(--space);
-}
-
 footer {
 	padding-block: 5rem;
 	text-align: center;
 	background-color: var(--cream);
 	margin-block-end: 7rem;
+	color: var(--black);
+	margin-inline: var(--space);
 
 	& .seal {
 	display: block;
