@@ -1,35 +1,49 @@
 :root {
 	/* color */
-	--cardcolor: var(--cream);
-	--cream:   #f4ede1;
-	--pink:   #eba8a8;
-	--landing: #d6c8b3;
+	--cardcolor:var(--cream);
+	--cream:#f4ede1;
+	--pink:#eba8a8;
+	--landing:#d6c8b3;
 
 	/* type */
-	--body:  "Cormorant Garamond";
-	--script: "Pinyon Script", serif;
-	--beauty: "Pinyon Script", serif;
+	--body:"Cormorant Garamond";
+	--script:"Pinyon Script", serif;
+	--beauty:"Pinyon Script", serif;
 	--love: "Alex Brush"; serif;
-	--ugly: "Imperial Script", serif;
+	--ugly:"Imperial Script", serif;
+
+	/* font-size */
+	--font-size-body:    1.3rem;
+	--font-size-nav:     calc(var(--font-size-body) * 0.8);
+	--font-size-script:  calc(var(--font-size-body) * 3);   /* title, blockquote lines */
+	--font-size-heading: calc(var(--font-size-body) * 4);   /* h3, em lines */
+
+	/* line-height */
+	--line-height-body:    1.7;
+	--line-height-script:  1.4;
+	--line-height-heading: 1;
+
+	/* space (padding, margin, gap, inset) */
+	--space:   1rem;
+	--space-s: calc(var(--space) * 1.5);
+	--space-m: calc(var(--space) * 2);
+	--space-l: calc(var(--space) * 3);
 }
 
+
 body {
-	background-color: var(--cream);
+	background-color: var(--landing);
 	font-family: var(--body);
-	font-size: 1.3rem;
-	line-height: 2.2rem;
+	font-size: var(--font-size-body);
+	line-height: var(--line-height-body);
 
 }
 
 article {
 	background-color: var(--cream);
-	padding-inline: 0.5rem;
+	padding-inline: var(--space);
 }
 
-section{
-	padding-block: 2rem;
-	padding-inline: 3rem;
-}
 
 span{
 	display: block;
@@ -37,7 +51,7 @@ span{
 
 header {
 	position: relative;
-	padding: 3rem;
+	padding: var(--space-l);
 	text-align: center;
 	display: flex;
 	flex-direction: column;
@@ -50,7 +64,7 @@ header {
 	&::after {
 		content: '';
 		position: absolute;
-		inset: 1rem;
+		inset: var(--space);
 		border: 1px solid var(--pink);
 	}
 }
@@ -58,13 +72,12 @@ header {
 nav{
 	color: var(--pink);
 	justify-content: center;
-	padding-block: 0.2rem;
-	padding-inline: 0.5rem;
+	padding-block: calc(var(--space) * 0.5);
+	padding-inline: var(--space);
 	position: sticky;
 	inset-block-start: 0rem;
 	z-index: 1;
 	background-color: var(--cardcolor);
-	margin-inline: -0.5rem;
 
 	ol{
 		display: grid;
@@ -79,14 +92,14 @@ nav{
 		text-align: center;
 		color: var(--cream);
 		font-family: var(--body);
-		font-size: 1rem;
-		line-height: 1.5rem;
+		font-size: var(--font-size-nav);
+		line-height: var(--line-height-heading);
 	}
 
 	a::after {
 		content: '';
 		position: absolute;
-		inset: 0.5rem;
+		inset: calc(var(--space) * 0.5);
 		border: 1px solid var(--pink);
 		}
 
@@ -108,13 +121,13 @@ h1{
 .title {
 	display:block;
 	font-family: var(--script);
-	font-size: 4rem;
-	line-height: 5rem;
+	font-size: var(--font-size-script);
+	line-height: var(--line-height-script);
 }
 
 
 p{
-	margin-block-start: 1rem;
+	margin-block-start: var(--space);
 
 	&.script{
 	font-family: var(--script);
@@ -130,15 +143,15 @@ blockquote {
 	position: relative;
 	background-color: var(--cardcolor);
 	color: var(--cream);
-	margin-block: 3rem;
-	padding: 3rem;
+	margin-block: var(--space-l);
+	padding: var(--space-l);
 	margin-inline: -1rem;
 	font-family: var(--script);
-	font-size: 4rem;
-	line-height: 4.5rem;
+	font-size: var(--font-size-script);
+	line-height: var(--line-height-script);
 
 	p{
-	padding-block-start:4rem;
+		padding-block-start: var(--space-l);
 	}
 
 	& p:first-child {
@@ -149,7 +162,7 @@ blockquote {
 	&::after {
 		content: '';
 		position: absolute;
-		inset: 1rem;
+		inset: var(--space);
 		border: 1px solid var(--pink);
 	}
 
@@ -161,26 +174,26 @@ blockquote {
 
 	& p.notbeauty {
 	font-family: var(--body);
-	font-size: 1.2rem;
-	line-height: 2.2rem;
+	font-size: 1.var(--space-m);
+	line-height: var(--line-height-body);
 	}
 }
 
 em{
 	display: block;
 	font-family: var(--body);
-	font-size: 5rem;
-	padding-block: 1.2rem;
+	font-size: 3rem;
+	padding-block: 1.var(--space-m);
 	color: var(--pink);
 }
 
 h3{
 	font-family: var(--script);
 	text-align: center;
-	font-size: 6rem;
-	line-height: 4.3rem;
+	font-size: 4rem;
+	line-height: 4.var(--space-l);
 	color: var(--cardcolor);
-	padding-block:2rem;
+	padding-block:var(--space-m);
 }
 
 strong{
@@ -191,7 +204,7 @@ strong{
 
  .credits p {
   color: var(--black);
-  margin-inline: 1rem;
+  margin-inline: var(--space);
 }
 
 footer {
@@ -204,8 +217,8 @@ footer {
 	display: block;
 	inline-size: 10rem;
 	margin-inline: auto;
-	margin-block-end: 1rem;
-	padding-block-end: 2rem;
+	margin-block-end: var(--space);
+	padding-block-end: var(--space-m);
 }
 }
 
@@ -225,10 +238,22 @@ blockquote {
 	position: relative;
 	background-color: var(--cardcolor);
 	color: var(--cream);
-	margin-block: 2rem;
-	padding: 3rem;
-	margin-inline: -0.5rem;
+	margin-block: var(--space-m);
+	padding: var(--space-l);
+	margin-inline: -1rem;
 	font-family: var(--script);
 	font-size: 3.8rem;
 	line-height: 5.5rem;
+}
+
+h3{
+	font-size: 5rem;
+	line-height: 4.var(--space-l);
+}
+em {
+	font-size: 4rem;
+}
+section{
+	padding-block: var(--space-m);
+	padding-inline: var(--space-l);
 }
