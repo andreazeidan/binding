@@ -7,7 +7,7 @@
 	--pink: #eba8a8;
 	--black: black;
 
-	--serif:  "Cormorant Garamond", "Cormorant", Garamond, Georgia, sans-serif;
+	--serif:  "Cormorant Garamond", sans-serif;
 	--beauty: "Pinyon Script", serif;
 	--love: "Alex Brush"; serif;
 	--ugly: "Imperial Script", serif;
@@ -34,13 +34,6 @@ h1{
 	color: var(--blue)
 	}
 
-}
-
-
-
-.about {
-	margin-block-end: 3rem;
-	text-align: left;
 }
 
 nav{
@@ -110,6 +103,11 @@ a:hover {
 	margin-block-start: 0.5rem;
 }
 
+.about {
+	margin-block-end: 3rem;
+	text-align: left;
+}
+
 .credits {
 	color: var(--black);
 	margin-inline: -1rem;
@@ -160,8 +158,8 @@ article {
 	background-size: cover;
 	padding-block-start: 45vh;
 }
-
 }
+
 @media screen and (width > 1175px){
 	nav ol {
 	display: grid;

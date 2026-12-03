@@ -11,6 +11,7 @@
 blockquote {
 	font-size: var(--font-size-script);
 }
+
 @media screen and (width > 600px) {
 blockquote {
 	font-size: var(--font-size-script);

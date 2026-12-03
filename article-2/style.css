@@ -5,3 +5,8 @@
 	/* type */
 	--script: "Alex Brush";
 }
+
+:focus-visible{
+	outline: 4px var(--cardcolor) solid;
+	outline-offset: 2px;
+}

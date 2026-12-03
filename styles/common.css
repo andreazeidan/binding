@@ -31,6 +31,10 @@
 	--space-xl: calc(var(--space) * 5);
 }
 
+:focus-visible{
+	outline: 4px var(--pink) solid;
+	outline-offset: 2px;
+}
 
 body {
 	background-color: var(--landing);
@@ -225,10 +229,11 @@ footer {
 	max-inline-size: 85ch;
 	margin-inline: auto;
 }
+
 body {
 	background-color: var(--landing);
-
 }
+
 blockquote {
 	display: flex;
 	align-items: flex-start;
@@ -248,13 +253,16 @@ h3{
 	font-size: 5rem;
 	line-height: 4.var(--space-l);
 }
+
 em {
 	font-size: 4rem;
 }
+
 section{
 	padding-block: var(--space-m);
 	padding-inline: var(--space-l);
 }
+
 .title {
 	display:block;
 	font-family: var(--script);
