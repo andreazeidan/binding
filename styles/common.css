@@ -121,7 +121,7 @@ h1{
 .title {
 	display:block;
 	font-family: var(--script);
-	font-size: var(--font-size-script);
+	font-size: 4rem;
 	line-height: var(--line-height-script);
 }
 
@@ -256,4 +256,10 @@ em {
 section{
 	padding-block: var(--space-m);
 	padding-inline: var(--space-l);
+}
+.title {
+	display:block;
+	font-family: var(--script);
+	font-size: 6rem;
+	line-height: var(--line-height-script);
 }
