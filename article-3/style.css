@@ -4,5 +4,15 @@
 
 	/* type */
 	--script: "Imperial Script", sans-serif;
+
+	--font-size-script:calc(var(--font-size-body) * 3);
 }
 
+blockquote {
+	font-size: var(--font-size-script);
+}
+@media screen and (width > 600px) {
+blockquote {
+	font-size: var(--font-size-script);
+}
+}

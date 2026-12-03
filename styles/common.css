@@ -13,21 +13,22 @@
 	--ugly:"Imperial Script", serif;
 
 	/* font-size */
-	--font-size-body:    1.3rem;
-	--font-size-nav:     calc(var(--font-size-body) * 0.8);
-	--font-size-script:  calc(var(--font-size-body) * 3);   /* title, blockquote lines */
-	--font-size-heading: calc(var(--font-size-body) * 4);   /* h3, em lines */
+	--font-size-body:1.3rem;
+	--font-size-nav:calc(var(--font-size-body) * 0.8);
+	--font-size-script:calc(var(--font-size-body) * 3);
+	--font-size-heading:calc(var(--font-size-body) * 4);
 
 	/* line-height */
-	--line-height-body:    1.7;
-	--line-height-script:  1.4;
-	--line-height-heading: 1;
+	--line-height-body:1.7;
+	--line-height-script:1.4;
+	--line-height-heading:1;
 
-	/* space (padding, margin, gap, inset) */
+	/* space */
 	--space:   1rem;
 	--space-s: calc(var(--space) * 1.5);
 	--space-m: calc(var(--space) * 2);
 	--space-l: calc(var(--space) * 3);
+	--space-xl: calc(var(--space) * 5);
 }
 
 
@@ -151,7 +152,7 @@ blockquote {
 	line-height: var(--line-height-script);
 
 	p{
-		padding-block-start: var(--space-l);
+		padding-block-start: var(--space-xl);
 	}
 
 	& p:first-child {
@@ -174,7 +175,7 @@ blockquote {
 
 	& p.notbeauty {
 	font-family: var(--body);
-	font-size: 1.var(--space-m);
+	font-size: var(--font-size-body);
 	line-height: var(--line-height-body);
 	}
 }
@@ -262,4 +263,5 @@ section{
 	font-family: var(--script);
 	font-size: 6rem;
 	line-height: var(--line-height-script);
+}
 }
