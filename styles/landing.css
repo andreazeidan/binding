@@ -36,6 +36,8 @@ h1{
 
 }
 
+
+
 .about {
 	margin-block-end: 3rem;
 	text-align: left;
@@ -115,7 +117,6 @@ a:hover {
 	padding-block: 2rem;
 	border-block-start: 1px solid var(--black);
 	margin-inline: 0.5rem;
-
 }
 
 .credits p {
