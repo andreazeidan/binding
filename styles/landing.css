@@ -3,10 +3,9 @@
 	--green: #564613;
 	--blue: #0C2A42;
 	--cream: #f4ede1;
-	--landing: #c38b8b;
+	--landing: #d6c8b3;
 	--pink: #eba8a8;
 	--black: black;
-
 
 	--serif:  "Cormorant Garamond", "Cormorant", Garamond, Georgia, sans-serif;
 	--beauty: "Pinyon Script", serif;
@@ -132,6 +131,7 @@ body {
 	background-attachment: fixed;
 	padding-block-start: 40vh;
 	background-color: var(--landing);
+
 }
 
 header {
@@ -153,19 +153,11 @@ article {
 	body {
 	background-image: url('../envelopeimage.png');
 	background-size: cover;
-	background-position: top center;
-	background-repeat: no-repeat;
-	background-attachment: fixed;
 	padding-block-start: 45vh;
-	background-color: var(--landing);
-}
-
-	article,header{
-	min-inline-size: 90vw;
 }
 
 }
-@media screen and (width > 915px){
+@media screen and (width > 1175px){
 	nav ol {
 	display: grid;
 	grid-template-columns: repeat(3,1fr);

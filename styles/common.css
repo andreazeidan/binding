@@ -3,7 +3,7 @@
 	--cardcolor: var(--cream);
 	--cream:   #f4ede1;
 	--pink:   #eba8a8;
-	--landing: #b78282;
+	--landing: #d6c8b3;
 
 	/* type */
 	--body:  "Cormorant Garamond";
@@ -16,18 +16,19 @@
 body {
 	background-color: var(--cream);
 	font-family: var(--body);
-	font-size: 1.2rem;
-	line-height: 2rem;
+	font-size: 1.3rem;
+	line-height: 2.2rem;
 
 }
 
 article {
 	background-color: var(--cream);
-	padding-inline: 1rem;
+	padding-inline: 0.5rem;
 }
 
 section{
-	margin-block: 2rem;
+	padding-block: 2rem;
+	padding-inline: 3rem;
 }
 
 span{
@@ -63,7 +64,7 @@ nav{
 	inset-block-start: 0rem;
 	z-index: 1;
 	background-color: var(--cardcolor);
-	margin-inline: -1rem;
+	margin-inline: -0.5rem;
 
 	ol{
 		display: grid;
@@ -118,7 +119,6 @@ p{
 	&.script{
 	font-family: var(--script);
 	font-size: 1.5rem;
-	padding-block-start: 1.5rem;
 }
 
 }
@@ -130,12 +130,20 @@ blockquote {
 	position: relative;
 	background-color: var(--cardcolor);
 	color: var(--cream);
-	margin-block: 2rem;
+	margin-block: 3rem;
 	padding: 3rem;
 	margin-inline: -1rem;
 	font-family: var(--script);
-	font-size: 1.8rem;
-	line-height: 2.6rem;
+	font-size: 4rem;
+	line-height: 4.5rem;
+
+	p{
+	padding-block-start:4rem;
+	}
+
+	& p:first-child {
+		padding-block-start: 0;
+	}
 
 
 	&::after {
@@ -147,14 +155,21 @@ blockquote {
 
 	&.beauty p:nth-of-type(even) {
 		align-self: flex-end;
-	}
+		text-align: right;
 
 	}
+
+	& p.notbeauty {
+	font-family: var(--body);
+	font-size: 1.2rem;
+	line-height: 2.2rem;
+	}
+}
 
 em{
 	display: block;
 	font-family: var(--body);
-	font-size: 3rem;
+	font-size: 5rem;
 	padding-block: 1.2rem;
 	color: var(--pink);
 }
@@ -162,7 +177,7 @@ em{
 h3{
 	font-family: var(--script);
 	text-align: center;
-	font-size: 4rem;
+	font-size: 6rem;
 	line-height: 4.3rem;
 	color: var(--cardcolor);
 	padding-block:2rem;
@@ -173,42 +188,47 @@ strong{
 	font-weight: bold;
 }
 
- .credits{
-	margin-block-end: 0;
-	padding-block-end: 2rem;;
-	margin-inline:0.1rem;
- }
+
  .credits p {
   color: var(--black);
   margin-inline: 1rem;
 }
 
-article section:last-child {
-	margin-block-end: 0;
-}
-
 footer {
-	background-color: var(--pink);
-	border-start-start-radius: 2rem;
-	border-start-end-radius: 2rem;
-	padding-block: 2rem;
+	padding-block: 5rem;
 	text-align: center;
+	background-color: var(--cream);
+	margin-block-end: 7rem;
 
 	& .seal {
 	display: block;
 	inline-size: 10rem;
 	margin-inline: auto;
 	margin-block-end: 1rem;
+	padding-block-end: 2rem;
 }
 }
 
 @media screen and (width > 600px) {
-	article,header{
-	max-inline-size: 70vw;
+	article,footer,nav,header{
+	max-inline-size: 85ch;
 	margin-inline: auto;
 }
 body {
 	background-color: var(--landing);
 
 }
+blockquote {
+	display: flex;
+	align-items: flex-start;
+	flex-direction: column;
+	position: relative;
+	background-color: var(--cardcolor);
+	color: var(--cream);
+	margin-block: 2rem;
+	padding: 3rem;
+	margin-inline: -0.5rem;
+	font-family: var(--script);
+	font-size: 3.8rem;
+	line-height: 5.5rem;
 }
