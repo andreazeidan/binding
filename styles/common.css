@@ -205,7 +205,6 @@ footer {
 @media screen and (width > 600px) {
 	article,header{
 	max-inline-size: 70vw;
-	min-inline-size: 90vw;
 	margin-inline: auto;
 }
 body {

@@ -160,6 +160,10 @@ article {
 	background-color: var(--landing);
 }
 
+	article,header{
+	min-inline-size: 90vw;
+}
+
 }
 @media screen and (width > 915px){
 	nav ol {
