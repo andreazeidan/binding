@@ -19,16 +19,16 @@
 	--font-size-heading:calc(var(--font-size-body) * 4);
 
 	/* line-height */
-	--line-height-body:1.7;
-	--line-height-script:1.4;
-	--line-height-heading:1;
+	--line-height-body:1.7em;
+	--line-height-script:1.4em;
+	--line-height-heading:1em;
 
 	/* space */
-	--space:   1rem;
-	--space-s: calc(var(--space) * 1.5);
-	--space-m: calc(var(--space) * 2);
-	--space-l: calc(var(--space) * 3);
-	--space-xl: calc(var(--space) * 5);
+	--space:1rem;
+	--space-s:calc(var(--space) * 1.5);
+	--space-m:calc(var(--space) * 2);
+	--space-l:calc(var(--space) * 3);
+	--space-xl:calc(var(--space) * 5);
 }
 
 :focus-visible{
@@ -111,8 +111,8 @@ nav{
 	.pink{
 		color: var(--pink);
 	}
-
 }
+
 p a{
 	color: var(--pink);
 	font-weight: bold;
@@ -123,13 +123,13 @@ h1{
 	font-size: 1rem;
 	line-height: 6rem;
 }
+
 .title {
 	display:block;
 	font-family: var(--script);
 	font-size: 4rem;
 	line-height: var(--line-height-script);
 }
-
 
 p{
 	margin-block-start: var(--space);
@@ -138,7 +138,6 @@ p{
 	font-family: var(--script);
 	font-size: 1.5rem;
 }
-
 }
 
 blockquote {
@@ -188,15 +187,14 @@ em{
 	display: block;
 	font-family: var(--body);
 	font-size: 3rem;
-	padding-block: 1.var(--space-m);
 	color: var(--pink);
 }
 
 h3{
 	font-family: var(--script);
 	text-align: center;
-	font-size: 4rem;
-	line-height: 4.var(--space-l);
+	font-size: var(--font-size-script);
+	line-height: var(--font-size-heading);
 	color: var(--cardcolor);
 	padding-block:var(--space-m);
 }
@@ -205,7 +203,6 @@ strong{
 	color: var(--cardcolor);
 	font-weight: bold;
 }
-
 
 footer {
 	padding-block: 5rem;
