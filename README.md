@@ -18,4 +18,3 @@ The background imagery reinforces the love letter concept through a sense of int
 I use the last word of each article's title as the foundation for its visual identity. These words capture the essence of each reading and help distinguish the different perspectives within the collection. Each article is assigned its own typeface and color palette, reflecting its individual tone, emotion, and relationship to the concept of a love letter.
 
 The typographic choices allow each essay to develop its own personality while remaining connected through the overall project. With color, and imagery it transforms the articles into a visual conversation about beauty, criticism, and the ways we express our love for design.
-
