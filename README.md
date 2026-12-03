@@ -5,15 +5,17 @@ https://www.markdownguide.org/cheat-sheet/
 
 # Project 3: *Binding*
 
-Demo/template for our [third projects](https://typography-interaction-2627.github.io/project/3/).
-
-> **Students will now create a “book,” assembling a collection of texts from their previous work into a cohesive whole—responding via their curation/selections, in writing, and with their design itself.**
->
-> The goal of this project is to apply the skills you have now developed across *multiple* web pages—creating your first *website*. This “book” will include a homepage (its cover), navigation (table of contents), individual pages for each text (chapters), and your introduction (a colophon). It will house your texts and allow a reader to move between them all. The final website will be responsive for screen ~~and print~~ layouts across all its pages.
-
-
 Binding Project is a collection of 3 articles about beauty, ugliness and the judgments we make about design. Each essay asks the same question from a different place: who decides what is beautiful, and what happens when we disagree? Yoon Soo Lee writes about growing up with judgment and learning to practice love. Alexandra Lange writes an open letter arguing that criticism is a form of love. Steven Heller questions the cult of ugly design coming out of the graduate schools of the early 1990s.
 
-The concept is love letter. because ... each article feels like ... Even thought "Cult of the ugly" was on the loist of articles not to pick, i felt strongly about... because it fits perfect with...
+The concept behind Binding Project is a love letter to design. Each author raises questions about beauty, ugliness, and the standards we use to judge design, challenging the way we understand and define what is considered beautiful. Despite their critiques, what connects all three articles is their underlying love for design. Their questioning comes not from a rejection of design, but from a desire to understand it, challenge it, and push it further.
 
-I am using the last word of each article title because these words....
+I wanted the project to feel like a love letter because I see criticism as an act of care. To question something is to be invested in it, and to challenge its conventions is to believe in its potential. Each article becomes a different expression of this relationship, combining critique with appreciation. The project explores the idea that loving design does not mean accepting it as it is, but continuously questioning, reflecting, and reimagining it.
+
+Although Cult of the Ugly was on the list of articles not to choose, I felt strongly about including it. By embracing what is considered ugly, the article challenges traditional standards of beauty and questions what is considered aesthetically pleasing. Its questioning of conventional beauty standards connects directly to the project's central theme. I saw it as an opportunity to explore how love for design can also mean challenging it.
+
+The background imagery reinforces the love letter concept through a sense of intimacy, sentimentality, and personal expression. The visual elements are intended to evoke the feeling of receiving or reading a letter, creating a more emotional and tactile experience.
+
+I use the last word of each article's title as the foundation for its visual identity. These words capture the essence of each reading and help distinguish the different perspectives within the collection. Each article is assigned its own typeface and color palette, reflecting its individual tone, emotion, and relationship to the concept of a love letter.
+
+The typographic choices allow each essay to develop its own personality while remaining connected through the overall project. With color, and imagery it transforms the articles into a visual conversation about beauty, criticism, and the ways we express our love for design.
+
